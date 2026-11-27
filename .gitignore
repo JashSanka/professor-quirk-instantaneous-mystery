@@ -1,0 +1,27 @@
+# Local Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Manim-generated renders and caches (recreate by rendering from source)
+**/media/videos/
+**/media/Tex/
+**/media/texts/
+**/partial_movie_files/
+revised/build/
+
+# Rendered video exports stay local and are uploaded as GitHub Release assets.
+*.mp4
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp

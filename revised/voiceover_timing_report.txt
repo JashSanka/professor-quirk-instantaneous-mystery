@@ -1,0 +1,69 @@
+PROFESSOR QUIRK AND THE MYSTERY OF INSTANTANEOUS SPEED
+FINAL TIMING REPAIR & LINE-BY-LINE SYNCHRONIZATION REPORT
+========================================================================
+
+Master Narration Source : Ajeenkya DY Patil University 9-enhanced-v2.mp3 (345.62s)
+Cleaned Voice-Over WAV  : revised/Professor_Quirk_Voiceover_Cleaned.wav (329.96s)
+Final Merged Episode    : revised/Professor_Quirk_Final.mp4 (331.62s, 1280x720, 30fps, H.264 + AAC)
+
+1. INVESTIGATION OF 345.62s -> 329.96s DIFFERENCE (ZERO SPEED-UP)
+------------------------------------------------------------------------
+- Zero atempo, time-stretching, or pitch-shifting was applied.
+- Every spoken sentence runs at 1.0x natural recording speed.
+- Removed segments (total 15.66s):
+  [01] 00:00.000 -> 00:07.800 (-7.800s): Unwanted Auphonic intro bumper + initial dead air
+  [02] 02:17.630 -> 02:18.000 (-0.370s): False-start "h" in "Watch what happens [h] as h shrinks"
+  [03] 03:16.540 -> 03:16.900 (-0.360s): False-start "fl-" in "...original [fl-] fraction"
+  [04] 05:24.090 -> 05:24.240 (-0.150s): Tightened hesitation pause in "...v(t) = d [pause] s / dt = 2t"
+  [05] 05:38.700 -> 05:45.617 (-6.917s): Trailing silence + unwanted Auphonic outro bumper
+
+2. LINE-BY-LINE SYNCHRONIZATION TABLE (ALL 6 SCENES)
+------------------------------------------------------------------------
+| Spoken line | Audio start | Audio end | Visual start | Visual end |
+|---|---|---|---|---|
+| [S1-01] Eureka! Behold my proudest creation: the Instant-O-Meter. | 0.00s | 4.09s | 0.00s | 4.55s |
+| [S1-02] Watch closely! It computes average speed over an interval of 5 seconds. | 4.76s | 8.82s | 4.55s | 9.30s |
+| [S1-03] Flawless! Twenty metres per second over the entire run. | 9.54s | 13.12s | 9.30s | 13.65s |
+| [S1-04] Now for the real test: what is its speed at exactly this single frozen instant? | 13.88s | 19.00s | 13.65s | 19.75s |
+| [S1-05] Great heavens! The machine is shuddering violently! | 19.99s | 22.88s | 19.75s | 23.70s |
+| [S1-06] The average speed tells me how fast it went over 5s... My machine cannot answer! | 23.91s | 30.44s | 23.70s | 31.05s |
+| [S1-07] Can we determine exact velocity at a single frozen instant? That's our mystery. | 31.27s | 38.95s | 31.05s | 40.00s |
+| [S2-01] To solve the mystery, we must understand what average speed really measures. | 40.12s | 44.36s | 40.00s | 44.95s |
+| [S2-02] Any average rate of change compares how much the output changed to the change in input. | 45.17s | 51.27s | 44.95s | 52.15s |
+| [S2-03] Average speed tells us distance covered per second. Average velocity... | 52.40s | 59.66s | 52.15s | 61.45s |
+| [S2-04] In this journey, the car travels in one direction... equal here. | 61.71s | 69.99s | 61.45s | 70.20s |
+| [S2-05] Notice, this average is bound to a finite interval of 5 seconds. | 70.42s | 73.97s | 70.20s | 74.45s |
+| [S2-06] Did the car travel at a steady 20 m/s the whole time? Not necessarily. | 74.68s | 80.06s | 74.45s | 80.70s |
+| [S2-07] An average over five seconds cannot tell us the exact velocity at instant t = 2. | 80.92s | 86.61s | 80.70s | 87.60s |
+| [S2-08] An interval needs two moments in time. An instant is just one point... | 87.81s | 94.11s | 87.60s | 95.15s |
+| [S2-09] To capture velocity at an instant, we must leave arithmetic and enter graphs. | 95.36s | 100.33s | 95.15s | 101.07s |
+| [S3-01] Welcome to the geometry laboratory. Let us investigate f(x) = x^2. | 101.80s | 108.60s | 101.07s | 109.47s |
+| [S3-02] We fix a point P at x = 2, where f(2) = 4. This is our target instant. | 109.66s | 115.44s | 109.47s | 116.32s |
+| [S3-03] Pick a second point Q at distance h. A line through two distinct points is a secant. | 116.52s | 122.41s | 116.32s | 123.12s |
+| [S3-04] For f(x) = x^2, the secant slope simplifies to 4 + h. Watch what happens as h shrinks. | 123.33s | 130.92s | 123.12s | 132.12s |
+| [S3-05] Shrink h to 0.5. Q moves closer to P and the secant slope decreases. | 132.34s | 137.29s | 132.12s | 138.22s |
+| [S3-06] Even closer! When h = 0.1, Q almost touches P. Watch the slope approach 4. | 138.44s | 144.81s | 138.22s | 145.87s |
+| [S3-07] h = 0.01! Q is barely visible from P. The slope is now 4.01... | 146.10s | 156.66s | 145.87s | 157.92s |
+| [S3-08] The tangent slope is the limiting value of these secant slopes, and that limit is 4. | 158.13s | 163.71s | 157.92s | 164.72s |
+| [S3-09] Two points define a secant. As Q approaches P, secant slope approaches tangent slope. | 164.94s | 171.24s | 164.72s | 171.92s |
+| [S3-10] A geometric miracle. But how do we calculate that exact slope 4 algebraically? | 172.12s | 178.30s | 171.92s | 179.27s |
+| [S4-01] Here lies the heart of calculus: the formal definition of the derivative. | 180.21s | 188.80s | 179.27s | 189.57s |
+| [S4-02] Why can't we plug h = 0 directly into the original fraction? Look what happens. | 189.79s | 197.35s | 189.57s | 197.72s |
+| [S4-03] We cannot divide by zero, but h is approaching zero... So we simplify first. | 197.93s | 208.62s | 197.72s | 209.17s |
+| [S4-04] Let us evaluate f'(2) for f(x) = x^2 step by step through rigorous algebra. | 209.40s | 215.97s | 209.17s | 217.02s |
+| [S4-05] Step 2: Expand the binomial (2+h)^2 = 4 + 4h + h^2. | 217.22s | 225.49s | 217.02s | 225.77s |
+| [S4-06] The [h] terms cancel since h approaches 0... h(4+h)/h = 4+h. | 225.96s | 235.03s | 225.77s | 235.32s |
+| [S4-07] Step 4: Now that h is canceled... evaluate as h -> 0: 4 + 0 = 4. | 235.51s | 249.39s | 235.32s | 249.97s |
+| [S4-08] The number four! Exactly the tangent slope we observed on our graph. | 250.21s | 256.10s | 249.97s | 256.62s |
+| [S4-09] Now let us harness this mathematical power to conquer real-world speed and motion. | 256.82s | 258.94s | 256.62s | 259.52s |
+| [S5-01] Back to our car! Position is modelled by s(t) = t^2, metres and seconds. | 259.89s | 264.66s | 259.52s | 265.67s |
+| [S5-02] Watch how the position s(t) curves upward faster and faster as time passes. | 265.79s | 271.47s | 265.67s | 272.37s |
+| [S5-03] The derivative of position s(t) with respect to t is instantaneous velocity v(t). | 272.47s | 278.64s | 272.37s | 279.37s |
+| [S5-04] Using our limit result, derivative of t^2 is 2t. At t = 2s, v(2) = 4 m/s. | 279.46s | 286.53s | 279.37s | 287.12s |
+| [S5-05] Velocity has direction; speed is its magnitude. Here v = +4, so speed is 4 m/s. | 287.23s | 291.29s | 287.12s | 292.17s |
+| [S5-06] The tangent slope of this position-time curve gives exact instantaneous velocity. | 292.27s | 297.76s | 292.17s | 298.52s |
+| [S5-07] Now let us inject this mathematical algorithm into the Instant-O-Meter. | 298.62s | 302.31s | 298.52s | 303.02s |
+| [S6-01] Behold! The Instant-O-Meter, now powered by the derivative. | 303.52s | 307.57s | 303.02s | 308.27s |
+| [S6-02] Calibrating system, applying limit formula v(t) = ds/dt = 2t. | 308.37s | 313.22s | 308.27s | 313.92s |
+| [S6-03] It works! Exactly 4 metres per second at the frozen instant t = 2. | 314.02s | 318.31s | 313.92s | 318.77s |
+| [S6-04] The derivative tells us how fast a quantity changes... That is the power of calculus. | 318.90s | 329.96s | 318.77s | 331.62s |

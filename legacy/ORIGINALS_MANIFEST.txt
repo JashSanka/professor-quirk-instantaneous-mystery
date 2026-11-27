@@ -1,0 +1,35 @@
+LEGACY FILE ORGANIZATION MANIFEST
+
+Files moved without modification; SHA-256 verifies byte identity.
+
+
+
+scene1.py -> legacy/source_files/scene1.py
+SHA-256: cffdbeed3b53a4ef58eb7fdea5513b0b1eec8612e864d12cdda29919d7eb6354
+
+scene2.py -> legacy/source_files/scene2.py
+SHA-256: ff7d2bd616d2dbf7e38305ba04792a25679eb7f5b09b515fc54a4a634658cc0c
+
+scene3.py -> legacy/source_files/scene3.py
+SHA-256: 3db37aff5582842e36af1b52dda9f314dddb050a5c5dc7f8febf9f6a2f658cee
+
+scene4.py -> legacy/source_files/scene4.py
+SHA-256: 0030875df495144f6f1e4b313c74fae52efca66892ee83ff61a4ed3fbb34fa8c
+
+scene5_and_6.py -> legacy/source_files/scene5_and_6.py
+SHA-256: afa086c3b8a6a8eaffac5105ce1fabe96edd98606022aad55cd37c8cf437db88
+
+Video 1.mp4 -> legacy/older_video_exports/Video 1.mp4
+SHA-256: e52e5cf30c09cb3f873e00227d3ba44bfeded8c067ea93a2b56306aa223bf73d
+
+Video 2.mp4 -> legacy/older_video_exports/Video 2.mp4
+SHA-256: 20626076931761d8874d822d30ce30e303fcfe407bb4d89be3a0a8c436a503d1
+
+Video 3.mp4 -> legacy/older_video_exports/Video 3.mp4
+SHA-256: fc5578994666f10e69ec821e074cbccd52cdc9a1d25d844c944f0ee016fa5400
+
+Video 4.mp4 -> legacy/older_video_exports/Video 4.mp4
+SHA-256: c30da7851736d659b9ed25aab013ab938746f1dad48fec80f895f3091586d07b
+
+Video 5.mp4 -> legacy/older_video_exports/Video 5.mp4
+SHA-256: ee147e06091211bafc6c0f1590d8f9d0f7c927d40abc786618a3553ff30ccbe5
